@@ -39,7 +39,7 @@ author:
 - given: Tegan
   family: Emerson
 - given: Ińes
-  family: Garcı́a-Rodondo
+  family: García-Rodondo
 - given: Chester
   family: Holtz
 - given: Mit
